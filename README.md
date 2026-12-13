@@ -68,6 +68,7 @@
 - [imagecompressor](https://imagecompressor.com)
 - [onlinepngtools](https://onlinepngtools.com)
 - [photomania](https://photomania.net)
+- - [PicToHD](https://pictohd.com/)
 - [Promo image resizer](https://promo.com/tools/image-resizer)
 - [remove.bg](https://www.remove.bg)
 - [responsive breakpoints](https://responsivebreakpoints.com/)
